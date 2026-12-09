@@ -1,0 +1,187 @@
+# KATAISER
+# By cat team :5
+RecordCount: 676
+
+# Collect all berries (3) in the provided map.  Theo MUST press the button near the Huge Mess switch.
+# Timing ends upon exiting the level via the blue heart.
+# Dying is BANNED.  Save and quitting or otherwise exiting the level is also banned.
+# Thanks to Marlin for allowing me to use his map ^_^
+
+console load insanelynicemap
+   1
+
+#Start
+  36
+
+#lvl_11 (0)
+   7,L,J
+  11,L,Z
+   7,L,J
+  14,L,Z
+   1,R,J
+   5,R,D,X
+  13,R,G
+  19,R,J,G
+   2,R,G
+   1,R,J,G
+   7,R,G
+   7,R,J,G
+  40
+
+#lvl_1
+***
+   3,R,J,G
+   2,R,G
+   1,R
+  14,R,U,X
+  58,R,D,G
+***
+   1,R
+   1,L,J
+   2,J
+  14,R,D,X
+   1,R,J
+   9,R,D,X
+  13,R,G
+   6,R,J,G
+   7,R,G
+   3,R,J,G
+   8,R,G
+   2,R,K,G
+   1,R,G
+  26,R,J,G
+***
+   7,R,G
+   1,R,D
+  14,L,Z
+   1,R,J
+   8,R,D,X
+  13,R,G
+   3,R,J,G
+  16,R,G
+   2,R,J,G
+   6,R,G
+   1,R,K,G
+   3,R,G
+   2,R,J,G
+   7,R,G
+   1,R,J,G
+   5,R,G
+   1,R,K,G
+   3,R,G
+   2,R,J,G
+   9,R,G
+   5,R,J,G
+   4,J,G
+   1
+   5,R,D,X
+ 103
+***
+  14,R,D,X
+   1,L,J
+   5,L,D,X
+  14,L,G
+  25,L,J,G
+  14,L,U,Z
+   1,L,J,G
+   1
+   1,L,J,G
+   1,R
+   6,L
+   4,L,J
+  14,L,Z
+   1,L,J
+   2,L
+  10,L,D,X
+   7,R,J
+   5,R
+   2,R,K
+   9,R
+   2,R,D
+  15,L,D,X
+  17,L,D
+   2,L,J
+  13,R,D,X
+   2,L,J
+***
+   6,L,D,X
+  13,L,G
+   3,L,J,G
+   8,L,G
+   9,L,K,G
+   1,L,J,G
+  14,L,G
+   4,L,J,G
+   7,L,G
+   1,L,K,G
+  15,L,G
+   3,L,J,G
+   1,L,D,J
+  14,R,D,X
+   1,L,J,G
+   9,L,D,X
+  13,L,G
+   1,L,J,G
+   8,L,G
+***
+   7,L,K,G
+   1,L
+  14,L,U,Z
+   1,R,J,G
+   9,L,J
+   2
+   1,K
+  19,D
+  19,L,D
+  14,R,Z
+   1,L,J
+   5,L,D,X
+  13,L,G
+   2,J,G
+   5,G
+   3,L,G
+  11,L,J,G
+   9,L,G
+   1,L,J,G
+   5,L,G
+   2,L,K,G
+   1,L,G
+   1,L,J,G
+   9,L,G
+  40
+
+#lvl_11 (1)
+   1,D
+  14,R,D,X
+   1,L,J
+   5,L,D,X
+  13,L,G
+  34,L,J,G
+   1,L
+  15,L,D,X
+   3,L,D
+  14,R,D,X
+   7,R,J
+   6,L,K,G
+   3,R,J,G
+  10,R,Z
+   5,L,J
+   8,L,K,G
+   8,L
+   1,L,J
+   5,L,D,X
+  13,L,G
+   1,L,J,G
+   2,L,J,G
+  40
+
+#lvl_12
+   1,L,J,G
+   5,L,G
+   1,R
+  15,L,Z
+  12,L
+  10,L,U,X
+ 134
+
+ChapterTime: 0:22.389(1317)
