@@ -1,5 +1,5 @@
 # By Kataiser
-RecordCount: 592
+RecordCount: 692
 
 console load jieli/nya/jieli
    1
@@ -138,40 +138,59 @@ console load jieli/nya/jieli
   40
 
 #lvl_HikariShiho
-***S
    1,R,J
+***S
    1
    1,R
    2
   11,R,D,X
    1,L
-***
    5,J,G
    1,J
   15,R,U,X
   15,U,C
-***
 
-#   10,L,Z
-#    1,R,J
-#    4,R
-#   13,R,U,X
-#    1,J
-#  100,D
-
-  10,L,X
+  10,L,Z
    1,R,J
-   4,J
-  15,R,X
-  20,L,D
-  13,D
-***
-  35,R,D
+   3,R
+   1,R,K
+  13,R,U,X
+   1,J
+  19,L
+   5
+   1,L
+Repeat, 26
+   1,L,G
    1
+EndRepeat
 ***
-   6,R
-   6,R,J,G
- 100,R
+   1,L,G
+   3
+   1,L,G
+   1,J,G
+   1,K
+  21,R,J
+   1,J
+  12,K,G
+   1,R,J,G
+   1,L,J
+***
+   1,L
+   7,R
+   4,L
+ 100,R,D
+
+#   10,L,X
+#    1,R,J
+#    4,J
+#   15,R,X
+#   20,L,D
+#   13,D
+#   35,R,D
+#    1
+#    6,R
+#    6,R,J,G
+#  100,R
 
 
 #0:19.652(1156)
